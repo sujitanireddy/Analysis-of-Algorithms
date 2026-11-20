@@ -24,7 +24,7 @@ XOR (Exclusive OR) (pretty much the same as OR, but if both are same values then
 1 ^ 0 = 1
 1 ^ 1 = 0
 
-Another concept is understanding negation (NOT)
+Another concept is (NOT), it's flips all the bits
 ~1 = 0
 ~0 = 1
 
@@ -54,3 +54,13 @@ def count_bits(n):
 
 
 print(count_bits(3))
+
+#Python integers have no fixed size. The mask is how you pretend you’re in a 32-bit world like C or Java, where the bit tricks behave as expected.
+#To apply the mask
+
+mask = 0xFFFFFFFF #this is 32 (1's) in python
+number = 3
+number = 3 & mask #this will make sure we converted the number into a 32 bit integer
+
+#Another use case is for checking if a value is neg
+0X7FFFFFFF #this value is all 1's except for the 1st bit which is a 0
