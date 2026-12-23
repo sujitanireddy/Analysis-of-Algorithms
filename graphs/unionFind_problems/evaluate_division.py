@@ -46,15 +46,16 @@ class UnionFind:
         #Union by rank
         if self.rank[p1] > self.rank[p2]:
             self.parent[p2] = p1
+            self.weight[p2] = w1 / (w * w2)
 
         elif self.rank[p2] > self.rank[p1]:
             self.parent[p1] = p2
+            self.weight[p1] = (w * w2) / w1
 
         else:
             self.parent[p2] = p1
+            self.weight[p2] = w1 / (w * w2)
             self.rank[p1] += 1
-
-        self.weight[n1] = w
 
         return True
 
