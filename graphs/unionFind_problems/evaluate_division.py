@@ -9,6 +9,10 @@ Never solved a weighted UF problem and weak with division.
 Even for coming to graph conclusion, I got a hint from AI but very subtle hint.
 
 Division and math part I have to become more efficient so that I am not scrambling when these sorts of problems I encounter. 
+
+
+Saw the DFS/BFS approach and it's so much simpler, the trick was in how to model your graph.
+
 """
 import collections
 
